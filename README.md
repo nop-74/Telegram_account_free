@@ -1,6 +1,6 @@
 # Telegram_account_free
 📌Бесплатно регистрируем аккаунты Telegram📌
-
+![Alt text](https://github.com/nop-74/Telegram_account_free/blob/main/tg.jpg)
 Бесплатно регистрируем аккаунты Telegram
 Для начала в случае если вы работаете на Windows либо же у вас IPhone, вам нужно установить Android эмулятор, отлично подойдет Nox, а там можете использовать любой.
 - 1. Скачиваем приложение Hushed- Второй номер телефона [скачать](https://github.com/nop-74/Telegram_account_free/releases/download/Hushed/hushed-v5_6_2-mod-5mod_ru.apk)
