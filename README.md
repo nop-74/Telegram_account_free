@@ -16,3 +16,7 @@
 - 11. После подтверждаем капчу
 - 12. Слева вверху, мы видим наш номер, его указываем при регистрации в Telegram
 Указываем его в Telegram и получаем аккаунт!
+
+# угостить кофе
+
+![Alt text](https://github.com/nop-74/ArmDot_Trial_Remover/blob/main/coffe.png)
